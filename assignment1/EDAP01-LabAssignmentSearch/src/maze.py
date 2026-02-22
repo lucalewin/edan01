@@ -106,7 +106,7 @@ class maze:
                         color = colors[6]
                     elif (row,column) in e:
                         color = colors[5]
-                    elif (row,column) in f:
+                    elif (row,column) in [x[0] for x in f]:
                         color = colors[4]
                     else:
                         color = colors[self.grid[row][column]]
